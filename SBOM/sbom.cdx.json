@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://gitlab.com/procps-ng/procps/"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0-or-later AND LGPL-2.0-or-later AND LGPL-2.1-or-later"
+          }
+        }
+      ],
+      "name": "procps-ng",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "procps-ng"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "4.0.5-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "cf7eda42e1aebaa0adbcfcda76b01dea355e2ea0cf75a07691f0999b39bcf31d"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "297d024285493731a9b5fc876087d9ad654a7f350d066af8ceb2dfe9504ca05e"
+        }
+      ],
+      "purl": "pkg:rpm/procps-ng@4.0.5-1",
+      "type": "library",
+      "version": "4.0.5-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "c2e6d193cc78f84cd6ddb72aaf6d5c6a9162f0470e5992092057f5ff518562fa"
+        }
+      ],
+      "name": "procps-ng-4.0.5.tar.xz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://sourceforge.net/projects/procps-ng/files/Production/procps-ng-4.0.5.tar.xz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "procps-ng-4.0.5.tar.xz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://gitlab.com/procps-ng/procps/"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0-or-later AND LGPL-2.0-or-later AND LGPL-2.1-or-later"
+          }
+        }
+      ],
+      "name": "procps-ng",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "procps-ng"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "4.0.5-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "cf7eda42e1aebaa0adbcfcda76b01dea355e2ea0cf75a07691f0999b39bcf31d"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "297d024285493731a9b5fc876087d9ad654a7f350d066af8ceb2dfe9504ca05e"
+        }
+      ],
+      "purl": "pkg:rpm/procps-ng@4.0.5-1",
+      "type": "library",
+      "version": "4.0.5-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

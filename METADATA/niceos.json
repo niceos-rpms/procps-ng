@@ -1,0 +1,112 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.5,
+      "cpe": "cpe:2.3:a:procps-ng:procps:*:*:*:*:*:*:*:*",
+      "reason": "gitlab procps-ng/procps"
+    },
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:procps-ng:procps-ng:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "ncurses-devel"
+    ],
+    "Conflicts": [
+      "toybox < 0.8.2-2"
+    ],
+    "Provides": [
+      "procps-ng-i18n = 4.0.5-1"
+    ],
+    "Requires": [
+      "ncurses",
+      "procps-ng = 4.0.5-1"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/procps-ng@4.0.5-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "297d024285493731a9b5fc876087d9ad654a7f350d066af8ceb2dfe9504ca05e",
+  "metadata_format": 2,
+  "package_dir": "procps-ng",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/procps-ng.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "procps-ng-4.0.5.tar.xz",
+        "gost12": "d0d4d50eb231b576b0663f0c0d486eb8c389286f7da5b0ea0825dd31d431ee37",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "procps-ng-4.0.5.tar.xz",
+        "remote_url": "https://sourceforge.net/projects/procps-ng/files/Production/procps-ng-4.0.5.tar.xz",
+        "sha256": "c2e6d193cc78f84cd6ddb72aaf6d5c6a9162f0470e5992092057f5ff518562fa",
+        "size": 1517672,
+        "token": "https://sourceforge.net/projects/procps-ng/files/Production/procps-ng-4.0.5.tar.xz",
+        "wanted": "procps-ng-4.0.5.tar.xz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "4.0.5-1",
+    "gost12": "308fc0ba472a76a4ea7bd8c4471528219747cec5339f27d9cd4aa5a3956add91",
+    "license": "GPL-2.0-or-later AND LGPL-2.0-or-later AND LGPL-2.1-or-later",
+    "name_tag": "procps-ng",
+    "preprocessed_sha256": "8e3a1a0c2a8b1d1dc775131a704604d1e3c9e9fedcee3009eab98eed8ca60332",
+    "release": "1",
+    "sha256": "cf7eda42e1aebaa0adbcfcda76b01dea355e2ea0cf75a07691f0999b39bcf31d",
+    "summary": "Tools for monitoring and managing system processes",
+    "url": "https://gitlab.com/procps-ng/procps/",
+    "version": "4.0.5"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [
+      "procps-ng/procps"
+    ],
+    "hosts": [
+      "gitlab.com",
+      "sourceforge.net"
+    ]
+  }
+}
