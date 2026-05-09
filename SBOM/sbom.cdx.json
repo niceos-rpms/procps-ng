@@ -23,29 +23,29 @@
         },
         {
           "name": "niceos:evr",
-          "value": "4.0.5-1"
+          "value": "4.0.6-1"
         },
         {
           "name": "niceos:spec_sha256",
-          "value": "cf7eda42e1aebaa0adbcfcda76b01dea355e2ea0cf75a07691f0999b39bcf31d"
+          "value": "1150b39dbc46826e28ebf9d41890f694ced4280e01fd404d7ab77f05ac24a653"
         },
         {
           "name": "niceos:lock_sha256",
-          "value": "297d024285493731a9b5fc876087d9ad654a7f350d066af8ceb2dfe9504ca05e"
+          "value": "0354cee2fc1600d13c89b58cf052431235f9394cc7255739f7d587fabe09a1d3"
         }
       ],
-      "purl": "pkg:rpm/procps-ng@4.0.5-1",
+      "purl": "pkg:rpm/procps-ng@4.0.6-1",
       "type": "library",
-      "version": "4.0.5-1"
+      "version": "4.0.6-1"
     },
     {
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "c2e6d193cc78f84cd6ddb72aaf6d5c6a9162f0470e5992092057f5ff518562fa"
+          "content": "67bea6fbc3a42a535a0230c9e891e5ddfb4d9d39422d46565a2990d1ace15216"
         }
       ],
-      "name": "procps-ng-4.0.5.tar.xz",
+      "name": "procps-ng-4.0.6.tar.xz",
       "properties": [
         {
           "name": "niceos:source_kind",
@@ -57,11 +57,11 @@
         },
         {
           "name": "niceos:source_token",
-          "value": "https://sourceforge.net/projects/procps-ng/files/Production/procps-ng-4.0.5.tar.xz"
+          "value": "https://sourceforge.net/projects/procps-ng/files/Production/procps-ng-4.0.6.tar.xz"
         },
         {
           "name": "niceos:pool_path",
-          "value": "procps-ng-4.0.5.tar.xz"
+          "value": "procps-ng-4.0.6.tar.xz"
         }
       ],
       "type": "file"
@@ -90,20 +90,20 @@
         },
         {
           "name": "niceos:evr",
-          "value": "4.0.5-1"
+          "value": "4.0.6-1"
         },
         {
           "name": "niceos:spec_sha256",
-          "value": "cf7eda42e1aebaa0adbcfcda76b01dea355e2ea0cf75a07691f0999b39bcf31d"
+          "value": "1150b39dbc46826e28ebf9d41890f694ced4280e01fd404d7ab77f05ac24a653"
         },
         {
           "name": "niceos:lock_sha256",
-          "value": "297d024285493731a9b5fc876087d9ad654a7f350d066af8ceb2dfe9504ca05e"
+          "value": "0354cee2fc1600d13c89b58cf052431235f9394cc7255739f7d587fabe09a1d3"
         }
       ],
-      "purl": "pkg:rpm/procps-ng@4.0.5-1",
+      "purl": "pkg:rpm/procps-ng@4.0.6-1",
       "type": "library",
-      "version": "4.0.5-1"
+      "version": "4.0.6-1"
     },
     "tools": [
       {

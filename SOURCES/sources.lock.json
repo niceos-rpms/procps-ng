@@ -6,16 +6,16 @@
   },
   "items": [
     {
-      "dst_name": "procps-ng-4.0.5.tar.xz",
-      "gost12": "d0d4d50eb231b576b0663f0c0d486eb8c389286f7da5b0ea0825dd31d431ee37",
+      "dst_name": "procps-ng-4.0.6.tar.xz",
+      "gost12": "a01c27e3a7066a5e028ab0ed577567bd74233b0b001f45648fc664cc02c0a860",
       "index": 0,
       "kind": "Source",
-      "pool_path": "procps-ng-4.0.5.tar.xz",
-      "remote_url": "https://sourceforge.net/projects/procps-ng/files/Production/procps-ng-4.0.5.tar.xz",
-      "sha256": "c2e6d193cc78f84cd6ddb72aaf6d5c6a9162f0470e5992092057f5ff518562fa",
-      "size": 1517672,
-      "token": "https://sourceforge.net/projects/procps-ng/files/Production/procps-ng-4.0.5.tar.xz",
-      "wanted": "procps-ng-4.0.5.tar.xz"
+      "pool_path": "procps-ng-4.0.6.tar.xz",
+      "remote_url": "https://sourceforge.net/projects/procps-ng/files/Production/procps-ng-4.0.6.tar.xz",
+      "sha256": "67bea6fbc3a42a535a0230c9e891e5ddfb4d9d39422d46565a2990d1ace15216",
+      "size": 1580516,
+      "token": "https://sourceforge.net/projects/procps-ng/files/Production/procps-ng-4.0.6.tar.xz",
+      "wanted": "procps-ng-4.0.6.tar.xz"
     }
   ],
   "lock_format": 2,
@@ -26,7 +26,7 @@
     "evr": "4.0.6-1",
     "name": "procps-ng",
     "release": "1",
-    "version": "4.0.5"
+    "version": "4.0.6"
   },
   "rpmspec_context": {
     "defines": [],
@@ -35,8 +35,8 @@
   },
   "spec": {
     "file": "procps-ng.spec",
-    "gost12": "308fc0ba472a76a4ea7bd8c4471528219747cec5339f27d9cd4aa5a3956add91",
-    "preprocessed_sha256": "8e3a1a0c2a8b1d1dc775131a704604d1e3c9e9fedcee3009eab98eed8ca60332",
-    "sha256": "cf7eda42e1aebaa0adbcfcda76b01dea355e2ea0cf75a07691f0999b39bcf31d"
+    "gost12": "5c06fc9e87a8c1e55169522efff3bf2c9280e8b05edefd7b2cd647404454087f",
+    "preprocessed_sha256": "ef69284d0d420968147d7a0f7e08e1e2150674c5b57ff4f1e9930783581faade",
+    "sha256": "1150b39dbc46826e28ebf9d41890f694ced4280e01fd404d7ab77f05ac24a653"
   }
 }
