@@ -23,7 +23,7 @@
     "dir": "procps-ng",
     "dir_policy": "spec-basename",
     "epoch": null,
-    "evr": "4.0.5-1",
+    "evr": "4.0.6-1",
     "name": "procps-ng",
     "release": "1",
     "version": "4.0.5"

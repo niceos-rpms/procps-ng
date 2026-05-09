@@ -107,12 +107,8 @@ ln -srv %{buildroot}%{_bindir}/pidof %{buildroot}%{_sbindir}/pidof
 
 %changelog
 * Sun May 10 2026 NiceOS Team <support@niceos.ru> - 4.0.6-1
-- EN: * Update procps-ng to 4.0.6.
-* Refresh upstream source and rebuild package metadata.
-* Carry upstream stability and security-related fixes in core tools and libproc2.
-- RU: * Обновить procps-ng до версии 4.0.6.
-* Обновить исходники upstream и пересобрать метаданные пакета.
-* Подтянуть upstream-исправления стабильности и безопасности для основных утилит и libproc2.
+- Carry upstream stability and security-related fixes in core tools and libproc2.
+- Подтянуть upstream-исправления стабильности и безопасности для основных утилит и libproc2.
 
 
 * Fri Jan 09 2026 NiceOS Team <niceos@ncsgp.ru> - 4.0.5-1
